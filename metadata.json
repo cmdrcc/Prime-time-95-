@@ -1,0 +1,6 @@
+{
+  "name": "Prime Time '95",
+  "description": "1995 television station business simulation game with an 8-floor tower, 7-day scheduler, 1M viewer market, rival stations, newsroom, and original productions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
